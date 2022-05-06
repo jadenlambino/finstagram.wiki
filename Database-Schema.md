@@ -11,26 +11,14 @@ username | string | not null, unique
 email | string | not null, unique 
 hashed_password | string | not null
 
-# Following
+# Follows
 
 column name | type | constraints 
 --- | --- | ---
-id | integer | primary key
-user_id | integer | not null
-followed_id | integer | not null 
+followed_id | integer | not null
+followers_id | integer | not null
 
-* user_id references Users table
 * followed_id references Users table
-
-# Followers
-
-column name | type | constraints 
---- | --- | ---
-id | integer | primary key
-user_id | integer | not null
-followers_id | integer | not null 
-
-* user_id references Users table
 * followers_id references Users table
 
 # Photos
